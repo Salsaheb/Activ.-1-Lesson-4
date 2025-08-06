@@ -1,10 +1,17 @@
-i = 1  # initialise
+# Take input of a word
+string = input("Please enter your own word: ")
 
-# iterate loop till i is less than or equal to 5
-while i <= 5:
-    j = 1
-    while j <= 10:  # loop will iterate 10 times
-        print(j, end=" ")
-        j = j + 1  # increment of columns
-    print()  # move to the next line after inner loop ends
-    i = i + 1  # increment in rows
+# Take input of a character
+char = input("Please enter your own character: ")
+
+i = 0
+count = 0
+
+# Loop to find the occurrence of the character
+while i < len(string):  # corrected: ‹ to <
+    if string[i] == char:  # fixed indentation
+        count = count + 1
+    i = i + 1  # increment index outside the if
+
+# Display the result
+print("The total number of times", char, "has occurred =", count)
